@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile-banner.png" alt="Aniket Gawande — Backend, Cloud and Applied AI Engineering" width="100%">
+<img src="Aniket Gawande_ Code, Cloud, And Craft.png" alt="Aniket Gawande — Backend, Cloud and Applied AI Engineering" width="100%">
 
 **B.Tech Information Technology · PCCOE, Pune · Class of 2028**
 
